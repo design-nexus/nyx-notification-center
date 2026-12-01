@@ -1,6 +1,6 @@
 [Unit]
 Description=Nyx shell surfaces (Quickshell, without Shell Core)
-Documentation=https://github.com/nyxos-project/nyx-shell
+Documentation=https://github.com/design-nexus/nyx-shell
 After=graphical-session.target
 PartOf=graphical-session.target
 StartLimitIntervalSec=60
