@@ -1,6 +1,6 @@
 # Notification Center
 
-Notifications for NyxOS and [Omarchy](https://omarchy.org) that stay around: a panel on
+Notifications for NyxOS that stay around: a panel on
 the right edge of the screen with an Inbox, pinned notifications and searchable history.
 It takes its colors from the desktop theme.
 
