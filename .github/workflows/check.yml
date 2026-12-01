@@ -26,7 +26,7 @@ jobs:
           name: nyxos
       - name: Build and test the package
         run: |
-          nix build --print-build-logs "github:nyxos-project/nyx-packages#nyx-notification-center" \
+          nix build --print-build-logs "github:design-nexus/nyx-packages#nyx-notification-center" \
             --override-input nyx-notification-center "path:$GITHUB_WORKSPACE"
 
       # QML that doesn't parse fails; style notes don't.
